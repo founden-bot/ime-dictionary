@@ -1,0 +1,15 @@
+{
+  "name": "ime-dictionary",
+  "version": "1.0.0",
+  "description": "Convert user dictionaries between Microsoft IME, Google Japanese Input, ATOK, macOS, Gboard and Excel. 日本語入力のユーザー辞書を相互に変換します。",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:founden-bot/ime-dictionary",
+  "homepage": "https://slashtype.co/ja/user-jisho-henkan",
+  "bin": { "ime-dictionary": "cli.mjs" },
+  "exports": { "types": "./dist/ime-dictionary.d.ts", "default": "./dist/ime-dictionary.js" },
+  "files": ["dist", "cli.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test.mjs" },
+  "dependencies": { "fflate": "^0.8.2" }
+}
